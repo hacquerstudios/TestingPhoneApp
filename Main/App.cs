@@ -1,27 +1,9 @@
-﻿using S1API.PhoneApp;
+﻿using MelonLoader;
+using S1API.PhoneApp;
 using UnityEngine;
-using MelonLoader;
-[assembly: MelonInfo(
-	typeof(MyPhoneApp.MainMod),
-	"Template",
-	"0.0.1",
-	"Hacquer Studios"
-)]
 
-[assembly: MelonGame(null, "Schedule I")]
-
-namespace MyPhoneApp
+namespace PhoneAppTemplate
 {
-	public class MainMod : MelonMod
-	{
-		public override void OnInitializeMelon()
-		{
-			LoggerInstance.Msg("MyPhoneApp loaded");
-
-			// App registration goes here
-		}
-	}
-
 	public class App : PhoneApp
 	{
 		protected override string AppName => "Template";
