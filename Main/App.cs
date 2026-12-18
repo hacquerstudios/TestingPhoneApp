@@ -12,9 +12,9 @@ namespace PhoneAppTemplate
 	{
 		protected override string AppName => "Template";
 		protected override string AppTitle => "Template";
-		protected override string IconLabel => "Test";
+		protected override string IconLabel => "Ray's Contractors";
 		protected override string IconFileName => "appicon.png";
-
+		protected override EOrientation Orientation => EOrientation.Vertical;
 		protected override void OnCreated()
 		{
 			base.OnCreated();
@@ -63,7 +63,7 @@ namespace PhoneAppTemplate
 
 		protected override void OnCreatedUI(GameObject container)
 		{
-			MainUI.Build(container);
+			RayRealtyUI.Build(container);
 		}
 	}
 }

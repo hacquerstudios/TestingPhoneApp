@@ -7,10 +7,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <None Remove="Assets\appicon.png" />
-  </ItemGroup>
-
-  <ItemGroup>
+    <EmbeddedResource Include="Assets\appicon_.png" />
     <EmbeddedResource Include="Assets\appicon.png" />
   </ItemGroup>
 
@@ -18,6 +15,10 @@
     <PackageReference Include="LavaGang.MelonLoader" Version="0.7.3" />
     <PackageReference Include="S1API.Forked" Version="3.2.5" />
     <PackageReference Include="S1MAPI" Version="2.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Hacquer Studios DBA\Mods\ContractorMod\ContractorMod.csproj" />
   </ItemGroup>
 
   <ItemGroup>
